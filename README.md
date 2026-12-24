@@ -164,3 +164,33 @@ Project Repository: Marvel Universe Pro
 ⭐ If you find this project interesting, consider giving the repository a star!
 
 Built with Python, Streamlit, Pandas, and Plotly.
+
+---
+
+## Application Screenshots
+
+Explore the major modules and interactive features of Marvel Universe Pro.
+
+### 1. Executive Overview
+![Executive Overview](screenshots/Execution%20Overview.png)
+
+### 2. MCU Films Catalog
+![MCU Films Catalog](screenshots/MCU%20Films%20Catalog.png)
+
+### 3. Series and Animation
+![Series and Animation](screenshots/Series%20and%20Animation.png)
+
+### 4. Comics Library
+![Comics Library](screenshots/Comic%20Library.png)
+
+### 5. Characters and Power Lab
+![Characters and Power Lab](screenshots/Characters%20%26%20Power%20Lab.png)
+
+### 6. Box Office and Analytics
+![Box Office and Analytics](screenshots/Box%20Office%20%26%20Analytics.png)
+
+### 7. Watchlist and Reading List
+![Watchlist and Reading List](screenshots/Watchlist%20%26%20Reading%20List.png)
+
+### 8. Dataset Export
+![Dataset Export](screenshots/Dataset%20Export.png)
